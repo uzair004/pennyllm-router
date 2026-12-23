@@ -12,8 +12,8 @@ Thank you for your interest in contributing to PennyLLM!
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/muhammaduzair/pennyllm.git
-   cd pennyllm
+   git clone https://github.com/uzair004/pennyllm-router.git
+   cd pennyllm-router
    ```
 
 2. Install dependencies:
