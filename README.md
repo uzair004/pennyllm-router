@@ -2,7 +2,6 @@
 
 **Stop paying for LLM API calls during development.**
 
-[![npm](https://img.shields.io/npm/v/pennyllm)](https://www.npmjs.com/package/pennyllm)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -52,8 +51,10 @@ When Cerebras hits its rate limit, the next request goes to Google. When Google 
 ### 1. Install
 
 ```bash
-npm install pennyllm ai @ai-sdk/google
+npm install github:uzair004/pennyllm-router ai @ai-sdk/google
 ```
+
+pennyllm is an early version and is not on npm yet, so this installs it from GitHub. The first install builds the package and can take a minute.
 
 ### 2. Get a free API key
 
